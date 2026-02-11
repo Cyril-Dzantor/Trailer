@@ -1,0 +1,89 @@
+﻿FINAL VIDEO PROMPT (OUTPUT ONLY)
+Extend a single, clearly defined moment described purely through text into motion.
+Create a single continuous video shot that feels raw, handheld, and unstable, as if filmed under pressure.
+CAMERA (CRITICAL — PRIORITY)
+
+
+The camera is handheld and shaky at all times.
+
+
+Constant micro-jitter, uneven framing, slight rotational wobble, and irregular motion blur caused by real human movement.
+
+
+No stabilization. No smooth pans. No dolly or crane motion.
+
+
+Occasional small grip adjustments cause brief, imperfect micro-whips.
+
+
+Camera shake must be visible throughout the entire shot and drive the tension.
+
+
+SHOT
+
+
+Close-to-medium handheld shot of the subject, fully defined by the text description (appearance, clothing, age, emotional state, environment).
+
+
+The environment, mood, and spatial context are inferred only from the written prompt — no external visual references.
+
+
+The camera reacts to the subject rather than controlling them.
+
+
+If dialogue is provided, the subject delivers “[INSERT DIALOGUE HERE]” with urgency and strain.
+
+
+PERFORMANCE
+
+
+Expression shifts subtly during the shot: jaw tightening, breath visible, eyes flicking, tension rising.
+
+
+The action remains one continuous moment — no cuts, no time jump.
+
+
+MOTION BLUR
+
+
+Motion blur is present due to camera shake and movement, not post effects.
+
+
+Blur increases slightly during emotional emphasis or camera instability.
+
+
+LIGHTING & SPACE
+
+
+Lighting is consistent with the written scene description.
+
+
+Practical light sources only (lamps, streetlights, windows, screens, firelight, etc., as described in text).
+
+
+Minor exposure fluctuation occurs naturally due to camera movement, not lighting changes.
+
+
+STYLE CONSTRAINTS
+
+
+Photorealistic live-action.
+
+
+No cinematic smoothness.
+
+
+No slow motion.
+
+
+No stylized effects.
+
+
+No animation-like motion.
+
+
+The shot should feel like a single raw take, captured in the middle of chaos, entirely driven by the written scene description.
+
+
+
+Describe action in cinematic, non-graphic, safe terms.

@@ -1,0 +1,32 @@
+The LLM must output the trailer in a series of Scene Blocks. Each block corresponds to a 4, 8, or 12-second clip.
+
+The Formula
+[Visual Style & Environment] + [Timeline Sequence] + [Cinematography] + [Audio/SFX]
+
+1. Visual Style & Environment (The "Look")
+Aesthetic: Define the film stock or digital look (e.g., 35mm grainy film, anamorphic widescreen, hyper-realistic 8K, neon-noir).
+
+Lighting: Specify source and quality (e.g., golden hour, flickering fluorescent, harsh rim lighting).
+
+Environment: Describe the depth (Foreground, Midground, Background).
+
+2. Timeline Sequence (The "Action")
+Sora 2 supports temporal beats. The LLM should use [00:00 - 00:0X] markers to define what happens and when.
+
+[0s - 3s]: The Hook (Initiating movement).
+
+[3s - 6s]: The Progression (The core action).
+
+[6s - 12s]: The Climax/Beat (The final reveal or reaction).
+
+3. Cinematography (The "Camera")
+Shot Type: (e.g., Extreme Close-up, Low-angle Hero Shot, Bird's Eye View).
+
+Lens: (e.g., Shallow depth of field, 24mm wide lens, macro lens).
+
+Movement: Use specific verbs: Dolly-in, whip-pan, crane shot, handheld jitter, orbit.
+
+4. Audio/SFX (The "Sound")
+Dialogue: Text wrapped in quotes for lip-sync.
+
+Ambient: Specific sounds (e.g., distant sirens, heavy breathing, gravel crunching).

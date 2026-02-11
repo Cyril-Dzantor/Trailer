@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Logs and Debug
+*.log
+debug_output*.txt
+run_log*.txt
+verify_output*.txt
+
+# Project Artifacts - Output Text Files
+output_trailer*.txt
+
+# Generated Media
+generated_images/
+generated_videos/
+*.mp4
+
+# Editor directories
+.vscode/
+.idea/

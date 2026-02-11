@@ -1,0 +1,35 @@
+
+TRAILER STRUCTURE TEMPLATE
+
+1. The Hook (00:00 - 00:10)
+   - Goal: Grab attention immediately.
+   - Content: A striking image, line of dialogue, or sound cue.
+   - Tone: Sets the initial tone (funny, scary, epic, emotional).
+
+2. Setup / Introduction (00:10 - 00:30)
+   - Goal: Introduce world, characters, and status quo.
+   - Content: Calm pacing, narration/dialogue answering "Who?" and "Where?".
+
+3. Inciting Moment (00:30 - 00:45)
+   - Goal: The event that changes everything.
+   - Content: Shows the central problem, conflict, or goal. The story kicks off here.
+
+4. Escalation / Montage (00:45 - 01:05)
+   - Goal: Raise the stakes.
+   - Content: Faster cuts, rising music, action/comedy beats. Introduces supporting characters and stakes. Synced to music.
+
+5. Peak Moment (01:05 - 01:20)
+   - Goal: The biggest visual or emotional beat.
+   - Content: Dramatic line, explosive action, or major reveal. Music swells or drops out.
+
+6. Button / Final Beat (01:20 - 01:30)
+   - Goal: Leave them wanting more.
+   - Content: A memorable last moment (joke, scare, twist, or line).
+
+7. Title & Credits (01:30 - 01:40)
+   - Goal: Branding.
+   - Content: Title reveal, tagline, release date, studio logos.
+   - Genre Tweaks:
+     * Comedy: Punchline at end.
+     * Horror: One last scare.
+     * Action: Epic score finish.

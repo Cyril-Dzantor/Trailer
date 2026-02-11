@@ -1,0 +1,171 @@
+{
+  "trailer_duration_seconds": 100,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "structure_beat": "Transition / The Hook",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "Two minds. One experiment.",
+        "voice_over": null,
+        "music_cue": "A low, pulsating hum builds tension."
+      },
+      "is_transition": true,
+      "video_prompt": "[Visual Style & Environment: The scene opens with a hyper-realistic 8K digital aesthetic, bathed in deep, dark blues and metallic grays. The background is an infinite void, textured with faint wisps of smoke and subtle neural patterns flickering in and out like electrical pulses. Lighting is minimal, with a single spotlight illuminating the center of the frame, casting sharp contrasts and long shadows.] + [Timeline Sequence: [00:00 - 00:03] The words 'Two minds.' begin to materialize in the void, each letter forming from glowing neural pathways that weave together and pulse faintly, like synapses firing. The letters feel alive, shimmering with an organic, electric texture. [00:03 - 00:06] The letters dissolve into particles and reform as 'One experiment.', emerging in bold, metallic typography with sharp edges, subtly reflecting the light around them. The text lingers momentarily, vibrating slightly as if under tension. [00:06 - 00:12] Both phrases fade out simultaneously, leaving behind a faint neural pattern in the void that dissipates slowly, as if fading into the subconscious.] + [Cinematography: The camera begins with a slow dolly-in toward the center of the frame during the 'Two minds.' sequence, tightening into an extreme close-up of the glowing text as it morphs into 'One experiment.' The shot pulls back slightly as the text vibrates, creating a sense of unease and tension. Movement is smooth yet deliberate, heightening the cerebral tone.] + [Audio/SFX: A low, resonant hum builds steadily in the background, layered with faint electrical crackling sounds reminiscent of neurons firing. At the 00:03 mark, a sharp, metallic 'ping' accentuates the appearance of each word. At 00:06, the hum crescendos into a distorted, unsettling drone before abruptly cutting out as the text fades, leaving only faint echoes reverberating in the void.]"
+    },
+    {
+      "scene_id": 2,
+      "structure_beat": "The Hook",
+      "time_range": "00:00-00:10",
+      "trailer_script": {
+        "voice_over": "What happens when two minds become one?",
+        "on_screen_text": null,
+        "music_cue": "A low, pulsating hum builds tension."
+      },
+      "video_prompt": "[Visual Style & Environment] Aesthetic: Hyper-realistic 8K with a cold, metallic color grade. Lighting: Sharp, directional lighting casting deep shadows. Environment: Foreground shows intricate neural interface machinery, Midground focuses on the two neuroscientists, Background fades into a blurred array of glowing neural network projections. [Timeline Sequence] [00:00 - 00:03] A tight, over-the-shoulder shot of one neuroscientist staring at the neural interface as the machine hums to life. [00:03 - 00:06] Close-up of the second neuroscientist\u2019s face, beads of sweat forming, eyes wide with tension as the neural connection begins. [00:06 - 00:10] A rapid montage: a neural network visualization flickers and expands, their faces distort slightly as the connection deepens, and a burst of light engulfs the screen. [Cinematography] Shot Type: Tight close-ups and rapid cuts interspersed with wide tracking shots. Lens: Shallow depth of field for the close-ups; 50mm lens for the wide shots. Movement: Slow dolly-in on the machinery, quick snap-zooms to their faces, and a sweeping 360-degree orbit around the neural projections. [Audio/SFX] Dialogue: Voice-over says, 'What happens when two minds become one?' Ambient: Low, pulsating hum grows louder, crackling static from the neural interface, faint sound of a heartbeat increasing in pace."
+    },
+    {
+      "scene_id": 3,
+      "structure_beat": "Transition / Setup / Introduction",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "In the pursuit of understanding, boundaries must be crossed.",
+        "voice_over": null,
+        "music_cue": "Sparse piano notes with a haunting echo."
+      },
+      "is_transition": true,
+      "video_prompt": "The scene begins in total darkness [00:00 - 00:03]. A faint, flickering light pulses from the center of the screen, slowly revealing a textured metallic background with subtle scratches and futuristic circuitry details. The words 'In the pursuit of understanding, boundaries must be crossed' are barely visible, etched faintly into the surface. [00:03 - 00:06] As the light intensifies, the text begins to emerge fully, glowing with a cold, blue-white luminescence. The metallic background shifts subtly, as if alive, with rippling waves resembling neural pathways. [00:06 - 00:12] The camera performs a slow dolly-in, focusing on the glowing text which now appears to hover above the surface, casting sharp, dynamic shadows. A subtle, eerie hum grows louder, interspersed with faint whispers, electric sparks, and the distant sound of a heartbeat. The scene ends with the text pulsating once and abruptly fading to black with a sharp, digital glitch sound."
+    },
+    {
+      "scene_id": 4,
+      "structure_beat": "Setup / Introduction",
+      "time_range": "00:10-00:30",
+      "trailer_script": {
+        "voice_over": "Dr. Elara Vance and Dr. Julian Marsh... rivals, visionaries, and enemies. Together, they seek to unlock the human mind.",
+        "on_screen_text": null,
+        "music_cue": "Sparse piano notes with a haunting echo."
+      },
+      "video_prompt": "[Visual Style & Environment] Aesthetic: High-contrast digital with subtle film grain; Lighting: Stark white fluorescent with cold blue undertones; Environment: Laboratory setting with foreground cluttered with intricate equipment, midground featuring two figures, background obscured by frosted glass walls. [Timeline Sequence] [00:10 - 00:13] The Hook: Dr. Elara Vance adjusts neural headgear as sparks flicker from a malfunctioning device; [00:13 - 00:17] The Progression: Dr. Julian Marsh strides into frame, his silhouette sharp against the sterile light, gripping a tablet displaying complex neural data; [00:17 - 00:30] The Climax/Beat: Close-up of Elara\u2019s face, tension evident, as Julian\u2019s reflection appears in the glass behind her, his expression unreadable. [Cinematography] Shot Type: Medium close-ups transitioning to an over-the-shoulder perspective; Lens: 50mm lens with shallow depth of field; Movement: Slow dolly-in towards Elara, followed by a subtle orbit around Julian. [Audio/SFX] Dialogue: \"Dr. Vance, are you sure you\u2019re ready for this?\" Ambient: The hum of machines, faint electrical crackle, and distant echoes of footsteps; Music Cue: Sparse piano notes with a haunting echo."
+    },
+    {
+      "scene_id": 5,
+      "structure_beat": "Transition / Inciting Moment",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "The experiment begins.",
+        "voice_over": null,
+        "music_cue": "Tense strings rise as the ferrofluid sphere pulses violently."
+      },
+      "is_transition": true,
+      "video_prompt": "Aesthetic: Hyper-realistic 8K digital with subtle film grain, dark and moody color grading dominated by deep blues and blacks. Lighting: A single, flickering cold-white light source illuminates faint wisps of smoke drifting across the frame. Environment: The background is an infinite void of darkness with faint, glowing neural network patterns subtly pulsing in and out of existence. [00:00 - 00:03]: The words 'THE EXPERIMENT' begin to emerge from the darkness, faint at first, as if etched in glowing liquid metal. Letters form slowly, dripping and coalescing like mercury. Cinematography: Extreme close-up with a shallow depth of field, the camera focuses on individual letters as they form, with a dolly-out transition to reveal the full text. Audio/SFX: A low, ominous hum grows steadily louder, layered with faint whispers and static crackles. [00:03 - 00:06]: 'BEGINS.' appears below 'THE EXPERIMENT' in sharp, angular typography with a sudden burst of light, as if struck by an electric current. Cinematography: The camera tilts slightly upward with a smooth push-in, emphasizing the weight of the message. Audio/SFX: A sharp, crackling sound effect synchronizes with the light burst, followed by a deep, resonating bass drop. [00:06 - 00:12]: The letters glow intensely for a brief moment before disintegrating into particles of light, which spiral upward and fade into the void, leaving behind complete darkness. Cinematography: A slow upward tilt shot follows the particles as they dissolve. Audio/SFX: The whispers fade into silence, leaving only the sound of a faint, echoing heartbeat before cutting to the next scene."
+    },
+    {
+      "scene_id": 6,
+      "structure_beat": "Inciting Moment",
+      "time_range": "00:30-00:45",
+      "trailer_script": {
+        "voice_over": "But some truths should remain buried.",
+        "on_screen_text": null,
+        "music_cue": "Tense strings rise as the ferrofluid sphere pulses violently."
+      },
+      "video_prompt": "[Visual Style & Environment] Aesthetic: Anamorphic widescreen with dark, high-contrast tones; Lighting: Pulsing red and blue strobes casting harsh shadows; Environment: Foreground shows the neuroscientists\u2019 tense faces, Midground features the violently pulsating ferrofluid sphere, Background fades into obscured lab equipment and flickering monitors. + [Timeline Sequence] [00:30 - 00:33]: Extreme close-up of the ferrofluid sphere as it convulses, glowing with pulsating light, while sparks fly from nearby equipment. [00:33 - 00:36]: Medium shot of the neuroscientists exchanging panicked glances as the lab quakes, their faces illuminated by the sphere\u2019s violent glow. [00:36 - 00:45]: Low-angle shot tracking the sphere as it levitates, releasing tendrils of liquid-metal-like substance, followed by a sudden cut to black as the tendrils snap toward the camera. + [Cinematography] Shot Type: Extreme close-ups, medium two-shots, and dynamic low angles; Lens: Shallow depth of field, 50mm cinematic lens; Movement: Slow dolly-in transitioning to whip-pan, ending with chaotic handheld jitter. + [Audio/SFX] Dialogue: Voice-over: 'But some truths should remain buried.' Ambient: Pulsing low-frequency hum, escalating metallic clanging, and distant alarms; Music Cue: Tense strings rise dramatically, crescendoing into a sharp, distorted crescendo as the scene cuts to black."
+    },
+    {
+      "scene_id": 7,
+      "structure_beat": "Transition / Escalation / Montage",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "What they find will destroy them.",
+        "voice_over": null,
+        "music_cue": "A driving electronic beat intensifies with layered orchestral crescendos."
+      },
+      "is_transition": true,
+      "video_prompt": "The scene begins in a void-like darkness, with faint shimmering lights resembling distant stars scattered across the background. [00:00 - 00:03] The screen remains silent as the words 'What they find will destroy them.' begin to emerge slowly from the pitch-black void, each letter appearing one-by-one in a glowing, metallic font with sharp edges, as if etched from steel. [00:03 - 00:06] A subtle ripple effect distorts the text, mimicking the sensation of a pulse or heartbeat, while the background shifts slightly with waves of dim, eerie light. The camera pushes inward towards the text, creating a sense of looming inevitability. [00:06 - 00:12] Suddenly, the letters explode outward into fragments of light, as if being shattered, leaving behind a faint, glowing mist. The screen fades back to darkness. Cinematography involves a slow dolly-in with a shallow depth of field, focusing entirely on the text. Audio consists of a low, rumbling bass that crescendos into an ominous metallic screech as the text breaks apart, followed by a sharp silence."
+    },
+    {
+      "scene_id": 8,
+      "structure_beat": "Escalation / Montage",
+      "time_range": "00:45-01:05",
+      "trailer_script": {
+        "voice_over": "Memories collide. Minds fracture. Secrets unravel.",
+        "on_screen_text": null,
+        "music_cue": "A driving electronic beat intensifies with layered orchestral crescendos."
+      },
+      "video_prompt": "Aesthetic: Hyper-realistic 8K with neon-noir tones, sharp contrasts of light and shadow. Lighting: Flickering blue and red neon lights cast harsh, fractured patterns across the scene. Environment: A sterile, futuristic laboratory with shattered glass and scattered equipment in the foreground; a faintly glowing neural interface chair in the midground; a dark, endless void in the background. [00:45 - 00:48]: The Hook. Shot Type: Extreme close-up of a trembling hand reaching towards a cracked neural interface device. Lens: Macro lens capturing intricate details of trembling skin and flickering electrical sparks. Movement: Slow dolly-in. Audio/SFX: A faint static hum grows louder, accompanied by heavy, ragged breathing. [00:48 - 00:51]: The Progression. Shot Type: Low-angle shot of two figures, their faces partially obscured by shadow, locked in a tense standoff. Lens: 35mm with shallow depth of field, focusing sharply on the neural interface device between them. Movement: Sudden whip-pan to one figure lunging forward. Audio/SFX: A sharp, metallic clang followed by a rising electronic pulse. [00:51 - 00:57]: The Climax/Beat. Shot Type: Overhead view of the neural interface chair as glowing neural pathways burst outward like electrical veins, engulfing the room. Lens: Wide-angle lens capturing the full scope of the chaos. Movement: Rapid crane shot pulling back to reveal the spreading neural explosion. Audio/SFX: An orchestral crescendo merges with a distorted electronic pulse, punctuated by the line 'Memories collide. Minds fracture. Secrets unravel.' whispered in reverse. [00:57 - 01:05]: Montage. Shot Type: Rapid cuts between a screaming face in extreme close-up, a shattered glass panel reflecting fragmented memories, and a high-speed chase down a pulsating neural corridor seen in first-person perspective. Lens: Alternating between 50mm portrait lens for the close-up and a fisheye lens for the corridor. Movement: Handheld jitter for the face, whip-zooms for the glass, and frenetic forward motion for the corridor. Audio/SFX: Overlapping whispers, distorted screams, and the relentless electronic beat driving toward a deafening climax."
+    },
+    {
+      "scene_id": 9,
+      "structure_beat": "Transition / Peak Moment",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "The lines between reality and memory blur.",
+        "voice_over": null,
+        "music_cue": "Music drops to silence before a massive, distorted bass hit."
+      },
+      "is_transition": true,
+      "video_prompt": "The scene begins with a hyper-realistic 8K visual style, emphasizing a cold, metallic texture paired with subtle film grain for a gritty aesthetic. [00:00 - 00:03]: The screen fades from complete blackness as a faint pulse of light emerges in the center, resembling synaptic sparks in slow motion. The lighting is dim and eerie, with cool-toned hues of blue and silver flickering softly. The environment feels infinite, with no discernible foreground or background, creating a void-like setting. Cinematography starts with an extreme close-up of the pulsating light, using a macro lens to show intricate textures. Audio consists of faint electrical hums and distant, distorted whispers. [00:03 - 00:06]: The light begins to expand, revealing fragmented holographic patterns surrounding the screen, like shattered memories. The words 'The lines between reality and memory blur.' materialize in the center, each letter forming slowly with a glitch effect. Typography is sharp, futuristic sans-serif, glowing faintly in white with subtle chromatic aberration edges. Camera performs a slow dolly-in while the holographic fragments ripple outward, creating a sense of depth and motion. Audio intensifies with low-frequency bass rumbles and overlapping echoes of whispered phrases. [00:06 - 00:12]: The text shines brighter, then fractures into shards that scatter across the screen, fading into the void. The background morphs into a swirling vortex of blue and black, resembling neural pathways. Cinematography shifts to a dramatic wide shot, revealing the vortex consuming the text. Audio climaxes with a sharp synth crescendo and a sudden cut to silence, leaving the scene ominously unresolved."
+    },
+    {
+      "scene_id": 10,
+      "structure_beat": "Peak Moment",
+      "time_range": "01:05-01:20",
+      "trailer_script": {
+        "voice_over": "Julian: 'You think you know me? You know nothing.'",
+        "on_screen_text": null,
+        "music_cue": "Music drops to silence before a massive, distorted bass hit."
+      },
+      "video_prompt": "Aesthetic: Neon-noir with hyper-realistic 8K clarity, emphasizing cold tones of blue and black with flashes of red highlights. Lighting: Harsh, directional lighting from overhead fixtures, casting deep shadows and stark contrasts. Environment: The scene opens in a dark, sterile lab with shattered glass and overturned monitors in the foreground, Julian standing midground, while distorted reflections ripple across the reflective walls in the background. [00:00 - 00:03]: The Hook - Julian steps forward, slow-motion, as a monitor sparks behind him. Cinematography: Low-angle hero shot, 50mm lens, dolly-in toward Julian's face. Audio/SFX: Music cue fades into silence; faint electrical hum and glass crunching underfoot. Dialogue: 'You think you know me?' [00:03 - 00:06]: The Progression - Julian grabs a metal chair and throws it violently against the wall, shattering more equipment; the camera follows the chair's trajectory. Cinematography: Tracking shot, 35mm lens with slight handheld jitter for intensity. Audio/SFX: Metal clanging sharply upon impact, followed by the distorted bass hit. Dialogue: 'You know nothing.' [00:06 - 00:12]: The Climax/Beat - Julian lunges toward the camera, his eyes glowing unnaturally as the surroundings distort, warping reality in a burst of shifting geometry. Cinematography: Extreme close-up of Julian's glowing eyes, macro lens, rapid dolly zoom effect. Audio/SFX: The bass hit reverberates with an otherworldly pulse; faint whispers blend with Julian's heavy breathing."
+    },
+    {
+      "scene_id": 11,
+      "structure_beat": "Transition / Button / Final Beat",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "What happens when you lose control of your own mind?",
+        "voice_over": null,
+        "music_cue": "A dissonant, high-pitched sound fades out ominously."
+      },
+      "is_transition": true,
+      "video_prompt": "The scene opens in a digital void with a hyper-realistic 8K resolution. The screen is pitch black with faint, pulsating red and blue neon light in the background, as if emanating from an unseen source. [00:00 - 00:03] The words 'What happens when you lose control of your own mind?' begin to emerge in distorted fragments, as though they are being pieced together by an unseen force. The text is metallic silver with a subtle liquid chrome texture, reflecting the faint neon hues. The letters glitch and flicker as they form, accompanied by a deep, resonant hum. [00:03 - 00:06] The text fully assembles and pulses slightly as if alive, with a faint smoke effect swirling around its edges. The camera slowly dollies in, creating a sense of unease and confinement. The sound of a distant heartbeat grows louder, blending with a low, vibrating bass note. [00:06 - 00:12] Suddenly, the text begins to crack and disintegrate into fragments, which dissolve into darkness. The screen fades to black, and the audio cuts abruptly, leaving only silence and the lingering sense of tension."
+    },
+    {
+      "scene_id": 12,
+      "structure_beat": "Button / Final Beat",
+      "time_range": "01:20-01:30",
+      "trailer_script": {
+        "voice_over": "Julian telepathically: 'Because I\u2019m not finished with you yet.'",
+        "on_screen_text": null,
+        "music_cue": "A dissonant, high-pitched sound fades out ominously."
+      },
+      "video_prompt": "Aesthetic: Dark and moody digital 8K with high-contrast shadows and sharp details. Lighting: Flickering fluorescent light casts erratic shadows on cold, metallic walls. Environment: Foreground features Julian\u2019s intense face, Midground shows shattered glass floating in slow motion, Background fades into an ominous, empty lab. [01:20 - 01:23]: Julian\u2019s face in an extreme close-up, illuminated by the flickering light. His eyes glow faintly as he speaks telepathically, 'Because I\u2019m not finished with you yet.' Camera: Dolly-in with subtle handheld jitter to emphasize tension. Audio: High-pitched dissonance fades out ominously, layered with faint whispers. [01:23 - 01:26]: Julian\u2019s hand reaches out telekinetically, pulling shards of glass into a swirling vortex around him. Camera: Low-angle shot with a shallow depth of field, tracking the glass movement. Audio: Glass fragments clinking against each other, rising in intensity. [01:26 - 01:30]: The glass vortex erupts outward, revealing Julian standing defiantly as the lab collapses in slow motion behind him. Camera: Wide shot transitioning to orbit around Julian, capturing his stoic expression amidst chaos. Audio: A deep, resonant boom echoes as the glass shatters, followed by silence."
+    },
+    {
+      "scene_id": 13,
+      "structure_beat": "Transition / Title & Credits",
+      "time_range": "00:00-00:03",
+      "trailer_script": {
+        "on_screen_text": "MIND MERGE. The greatest experiment will be their downfall.",
+        "voice_over": null,
+        "music_cue": "Epic orchestral swell fades into silence."
+      },
+      "is_transition": true,
+      "video_prompt": "The scene opens with a hyper-realistic 8K digital look, the screen completely engulfed in a swirling black void, textured with faint, pulsating neural patterns resembling brain synapses. [00:00 - 00:03] The words 'MIND MERGE' slowly fade in from darkness, each letter emerging as if etched by glowing neural currents. The text is bold, sans-serif, and metallic, with a subtle blue-to-silver gradient, reflecting an otherworldly light source from above. A faint, glitchy distortion flickers around the edges of the letters. The camera begins with an extreme close-up of the 'M' and dolly-outs reveal the full title. Electric crackles and low bass rumbles underscore the tension, with a faint, distorted whisper of multiple voices overlapping. [00:03 - 00:06] The text dissolves into particles resembling neurons firing, transitioning to the second line: 'The greatest experiment will be their downfall.' This line appears letter by letter in a flickering typewriter effect, each word glowing momentarily before settling into place. The background shifts subtly, now showing faint, ghostly silhouettes of two faces staring at each other from opposing sides, blending into the neural patterns. [00:06 - 00:12] The camera slowly tilts upward as the text fades into a single glowing point, which bursts outward into a cascading wave of light particles, filling the screen. The ambient audio crescendos into a sharp, high-pitched tone before abruptly cutting to silence, leaving only the haunting echo of a single whispered word: 'Merge.'"
+    },
+    {
+      "scene_id": 14,
+      "structure_beat": "Title & Credits",
+      "time_range": "01:30-01:40",
+      "trailer_script": {
+        "voice_over": "Coming soon.",
+        "on_screen_text": null,
+        "music_cue": "Epic orchestral swell fades into silence."
+      },
+      "video_prompt": "Aesthetic: Hyper-realistic digital 8K with a cold, metallic color palette; Lighting: Dim, with harsh top-down spotlights casting elongated shadows; Environment: Foreground shows fragments of shattered glass floating in slow motion, Midground focuses on two silhouetted figures facing each other, Background is a deep void-like expanse with faint neural network patterns pulsating. [00:00 - 00:03]: The Hook - Extreme Close-up of a neural interface device glowing ominously as wires pulse with light; Lens: Macro lens; Movement: Slow dolly-out to reveal the device held in trembling hands. [00:03 - 00:06]: The Progression - Medium shot of the two neuroscientists locking eyes, tension visible; Lens: 50mm cinematic lens; Movement: Orbiting shot around them as sparks fly from malfunctioning machinery. [00:06 - 00:12]: The Climax/Beat - Low-angle shot showing the device activating, unleashing a burst of energy that shatters the environment into neural fractals; Lens: Wide-angle lens with shallow depth of field; Movement: Handheld jitter transitioning into a crane shot pulling away to reveal the fractured void. Audio/SFX: Epic orchestral swell crescendo with a sudden fade into silence, followed by the voice-over: 'Coming soon.' Ambient: Distant electrical hums and faint whispers echoing in the void."
+    }
+  ],
+  "final_button": {
+    "on_screen_text": "What secrets would you risk everything to uncover?",
+    "voice_over": "Mind Merge. In theaters this Winter.",
+    "music_cue": "A single haunting piano note reverberates."
+  }
+}
